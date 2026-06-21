@@ -1,0 +1,6 @@
+pyproject.toml
+product_compare_agent.egg-info/PKG-INFO
+product_compare_agent.egg-info/SOURCES.txt
+product_compare_agent.egg-info/dependency_links.txt
+product_compare_agent.egg-info/requires.txt
+product_compare_agent.egg-info/top_level.txt

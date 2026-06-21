@@ -1,0 +1,7 @@
+pydantic>=2.7
+rapidfuzz>=3.9
+
+[dev]
+pytest>=8.2
+ruff>=0.6
+black>=24.8

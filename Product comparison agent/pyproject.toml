@@ -1,0 +1,27 @@
+[project]
+name = "product-compare-agent"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.7",
+  "rapidfuzz>=3.9",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2",
+  "ruff>=0.6",
+  "black>=24.8",
+]
+
+# --- Tool configs (one place for everyone) ---
+[tool.ruff]
+line-length = 100
+
+[tool.black]
+line-length = 100
+
+# --- Recommended if you ever build/publish the package ---
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
